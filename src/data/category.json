@@ -1,0 +1,18 @@
+{
+    "categories": [
+  
+      { "_id": "1","name":"Orthopedics", "icon":"icofont-bone", "image":"src/assets/service/service-2.jpg","summary":"Expert care for bones, joints, and muscles."},
+
+      { "_id": "2","name":"Cardiology", "icon":"icofont-heart-beat-alt", "image":"src/assets/depts/cardio.jfif","summary":"Advanced heart care for optimal cardiovascular health."},
+
+      { "_id": "3","name":"Child Care", "icon":"icofont-baby", "image":"src/assets/depts/child_care.jfif","summary":"Comprehensive care for children's health needs."},
+
+      { "_id": "4","name":"Gynecology", "icon":"icofont-dna-alt-1", "image":"src/assets/depts/gynecology.jfif","summary":"Specialized care for women’s reproductive health."},
+
+      { "_id": "5","name":"Neurology", "icon":"icofont-brain-alt", "image":"src/assets/depts/neurology.jfif","summary":"Expert diagnosis and treatment for neurological disorders."},
+
+      { "_id": "6","name":"Oncology", "icon":"icofont-hospital", "image":"src/assets/depts/oncology.jfif","summary":"Comprehensive cancer care with personalized treatments."}
+
+    ]
+  }
+  
